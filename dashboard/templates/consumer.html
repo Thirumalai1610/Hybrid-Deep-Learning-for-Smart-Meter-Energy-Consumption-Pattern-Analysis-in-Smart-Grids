@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Consumer Explorer</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<h1>Consumer {{ consumer }}</h1>
+
+<h2>Consumption Values</h2>
+
+<ul>
+
+{% for value in consumption %}
+<li>{{ value }}</li>
+{% endfor %}
+
+</ul>
+
+<a href="/">Back</a>
+
+</body>
+</html>

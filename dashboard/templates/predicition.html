@@ -1,0 +1,11 @@
+<h2>Prediction Result</h2>
+
+<p>Probability of Theft: {{ probability }}</p>
+
+{% if prediction == 1 %}
+<h3 style="color:red">Electricity Theft Detected</h3>
+{% else %}
+<h3 style="color:green">Normal Consumption</h3>
+{% endif %}
+
+<a href="/">Back</a>

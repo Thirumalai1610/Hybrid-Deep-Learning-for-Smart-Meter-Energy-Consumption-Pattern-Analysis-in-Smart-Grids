@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Overview</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<h1>Model Overview</h1>
+
+<h3>Total Consumers: {{ n_total }}</h3>
+<h3>Theft Consumers: {{ n_theft }}</h3>
+<h3>Normal Consumers: {{ n_normal }}</h3>
+
+<h2>Model Metrics</h2>
+
+<ul>
+<li>Accuracy: {{ metrics['accuracy'] }}</li>
+<li>Precision: {{ metrics['precision'] }}</li>
+<li>Recall: {{ metrics['recall'] }}</li>
+<li>F1 Score: {{ metrics['f1'] }}</li>
+<li>ROC AUC: {{ metrics['roc_auc'] }}</li>
+</ul>
+
+<a href="/">Back</a>
+
+</body>
+</html>
